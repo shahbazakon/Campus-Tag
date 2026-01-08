@@ -1,0 +1,38 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub-cache/
+build/
+coverage/
+flutter_*.png
+.idea/
+.vscode/
+*.iml
+
+# Platform-specific
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+macos/Flutter/Flutter.podspec
+macos/Pods/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+web/.dart_tool/
+
+# Generated files
+**/GeneratedPluginRegistrant.*
+**/*.g.dart
+**/*.mocks.dart
+
+# Sensitive
+*.keystore
+*.jks
+key.properties
+
+# Misc
+pubspec.lock
+.DS_Store
+*.log
